@@ -210,11 +210,7 @@ Through this academic project, practical understanding was developed in:
 
 Computer Science & Engineering Student
 
-Student ID: 231071033
-
 Course: Information System Analysis and Design
-
-Course Code: CSE 3206
 
 GitHub: [@mdaminulhaquekhan](https://github.com/mdaminulhaquekhan)
 
